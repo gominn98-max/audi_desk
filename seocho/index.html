@@ -930,6 +930,12 @@
   /* 숫자 + 한글 단위가 붙어 보이지 않도록 */
   .pick-meta,.g-detail-sub,.g-plate-stock,.warr-per,.hp-live,.cert,.chan-txt span{letter-spacing:.005em}
   .pick-meta b,.g-detail-sub b{letter-spacing:0}
+
+  /* showroom card : readable map + official links */
+  .showroom.is-plain .addr a{color:#FAF7F2;border-bottom:1px solid rgba(250,247,242,.5);font-weight:600}
+  .showroom.is-plain .addr a:hover{color:var(--bronze-soft);border-color:var(--bronze-soft)}
+  .official-links a{color:var(--muted)}
+  .official-links a:hover{color:var(--text)}
 </style>
 </head>
 <body>
@@ -1405,12 +1411,6 @@
             <li><b>Email</b><span>kyungho_ko@kcc.co.kr</span></li>
           </ul>
           <ul class="prof-contact reveal" style="--d:.24s">
-            <li><a href="tel:01096096009">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h2.1l1.6 4-2 1.4a12.5 12.5 0 0 0 5.8 5.8l1.4-2 4 1.6v2.1a2.6 2.6 0 0 1-2.9 2.6C10.9 18.3 5.7 13.1 4 6.4A2.6 2.6 0 0 1 6.6 3.5Z"/></svg>
-              010-9609-6009</a></li>
-            <li><a href="mailto:kyungho_ko@kcc.co.kr">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.8 6.8 8.2 6 8.2-6"/></svg>
-              kyungho_ko@kcc.co.kr</a></li>
             <li><a href="https://open.kakao.com/o/sxQYmNRg" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.2C6.8 3.2 2.6 6.5 2.6 10.6c0 2.6 1.7 4.9 4.2 6.4-.2.9-.8 3-.9 3.4-.1.5.2.5.5.3.3-.2 3.4-2.3 4-2.7.5.1 1 .1 1.6.1 5.2 0 9.4-3.3 9.4-7.4S17.2 3.2 12 3.2Z"/></svg>
               카카오톡 1:1 오픈채팅</a></li>

@@ -820,7 +820,7 @@
   .hp-stats div:nth-child(2){padding-left:12px}
   .hp-stats dt{margin:0;font-family:"Barlow Condensed",sans-serif;font-size:9px;letter-spacing:.2em;
     text-transform:uppercase;color:rgba(250,247,242,.5)}
-  .hp-stats dd{margin:2px 0 0;font-family:"Barlow Condensed",sans-serif;font-size:clamp(1.35rem,4vw,1.7rem);
+  .hp-stats dd{margin:2px 0 0;font-family:"Barlow Condensed",sans-serif;font-size:clamp(1.15rem,3.4vw,1.55rem);
     font-weight:600;line-height:1;letter-spacing:.01em;color:#FAF7F2}
   .hp-stats dd i{font-style:normal;font-size:.5em;margin-left:2px;color:rgba(250,247,242,.62)}
   .hp-foot{margin:12px 0 0;font-size:9.5px;letter-spacing:.04em;color:rgba(250,247,242,.45);line-height:1.6}
@@ -840,6 +840,10 @@
   .strip-card.is-type .strip-txt em{color:rgba(250,247,242,.92)}
   .strip-card.is-type:hover .strip-txt em{border-color:var(--bronze-soft);color:var(--bronze-soft)}
   .strip-card.is-type .strip-body{margin-top:auto}
+  .strip-card.is-type .strip-mid{flex:1;display:flex;align-items:center;padding:10px 0 14px;position:relative;z-index:1}
+  .strip-card.is-type .strip-mid em{font-style:normal;font-family:"Bodoni Moda",Georgia,serif;
+    font-size:clamp(1.5rem,2.6vw,2rem);line-height:1;letter-spacing:-.02em;color:rgba(250,247,242,.34)}
+  .strip-card.is-type:hover .strip-mid em{color:rgba(203,175,134,.6)}
 
   /* garage : plate stock line, colour counts, copy button */
   .g-plate .g-plate-stock{margin-top:2px;font-family:"Barlow Condensed",sans-serif;font-size:10px;
@@ -899,6 +903,24 @@
     font-size:12.5px;color:var(--text);border-bottom:1px solid transparent;width:fit-content}
   .prof-contact a:hover{color:var(--red);border-color:rgba(200,16,46,.4)}
   .prof-contact svg{width:14px;height:14px;color:var(--muted-2);flex:none}
+
+  /* showroom dark card : readable ghost button + small-screen guards */
+  .showroom.is-plain .btn-ghost{border-color:rgba(250,247,242,.38);color:#FAF7F2;background:transparent}
+  .showroom.is-plain .btn-ghost:hover{background:#FAF7F2;border-color:#FAF7F2;color:var(--ink)}
+  .showroom.is-plain .hours{border-top-color:rgba(250,247,242,.2)}
+
+  @media(max-width:640px){
+    .hp-stats dd{font-size:1.15rem}
+    .hero-plate{aspect-ratio:5/4}
+    .hp-mid{margin:14px 0}
+    .strip-card.is-type{aspect-ratio:1/1}
+    .strip-card.is-type .strip-mid{padding:6px 0 8px}
+    .g-copy .btn{width:100%}
+    .warr-card h3{font-size:1.12rem}
+  }
+  @media(max-width:400px){
+    .hero-title{font-size:clamp(1.75rem,11.4vw,2.6rem)}
+  }
 </style>
 </head>
 <body>
@@ -1003,21 +1025,25 @@
         <a class="strip-card is-type reveal" href="#visit" style="--d:0s">
           <span class="big" aria-hidden="true">01</span>
           <span class="strip-tag">{01 · SEOCHO}</span>
+          <span class="strip-mid" aria-hidden="true"><em>Seocho</em></span>
           <span class="strip-txt strip-body"><b>서초전시장</b><span>반포대로 81 · 연중무휴 상담</span><em>오시는 길</em></span>
         </a>
         <a class="strip-card is-type reveal" href="#garage" style="--d:.08s">
           <span class="big" aria-hidden="true">02</span>
           <span class="strip-tag">{02 · REAL STOCK}</span>
+          <span class="strip-mid" aria-hidden="true"><em>179</em></span>
           <span class="strip-txt strip-body"><b>지금 있는 실차</b><span>가용 10개 차종 · 43개 트림</span><em>재고 보기</em></span>
         </a>
         <a class="strip-card is-type reveal" href="#picks" style="--d:.16s">
           <span class="big" aria-hidden="true">03</span>
           <span class="strip-tag">{03 · DECEMBER}</span>
+          <span class="strip-mid" aria-hidden="true"><em>Dec</em></span>
           <span class="strip-txt strip-body"><b>12월 프로모션</b><span>금융 · 재고 · 조건 상담</span><em>이달의 추천</em></span>
         </a>
         <a class="strip-card is-type reveal" href="#warranty" style="--d:.24s">
           <span class="big" aria-hidden="true">04</span>
           <span class="strip-tag">{04 · WARRANTY}</span>
+          <span class="strip-mid" aria-hidden="true"><em>Care</em></span>
           <span class="strip-txt strip-body"><b>보증혜택</b><span>Full Care⁺ · Service · 카케어</span><em>혜택 보기</em></span>
         </a>
       </div>

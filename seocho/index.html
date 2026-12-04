@@ -932,8 +932,10 @@
   .pick-meta b,.g-detail-sub b{letter-spacing:0}
 
   /* showroom card : readable map + official links */
-  .showroom.is-plain .addr a{color:#FAF7F2;border-bottom:1px solid rgba(250,247,242,.5);font-weight:600}
-  .showroom.is-plain .addr a:hover{color:var(--bronze-soft);border-color:var(--bronze-soft)}
+  .showroom.is-plain .addr a{display:inline-flex;align-items:center;margin:6px 6px 0 0;padding:4px 9px;
+    color:#FAF7F2;background:rgba(250,247,242,.10);border:1px solid rgba(250,247,242,.45);
+    border-radius:2px;font-size:.82rem;font-weight:700;letter-spacing:0}
+  .showroom.is-plain .addr a:hover{color:var(--ink);background:#FAF7F2;border-color:#FAF7F2}
   .official-links a{color:var(--muted)}
   .official-links a:hover{color:var(--text)}
 </style>
